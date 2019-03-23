@@ -9,20 +9,20 @@
 ## Branches naming convention
 
 ### For new feature
-- <username>/<feature>
+- \<username>/\<feature>
 
 ### For a bug fix
-- <username>/fix/<feature>
+- \<username>/fix/\<feature>
 
 ## Commit message
 
 ### Feature
 
-- feat: <Commit_message>
+- feat: \<Commit_message>
 
 ### Bug fix
 
-- fix: <commit_message>
+- fix: \<commit_message>
 
 ### Refactor
 
