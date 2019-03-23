@@ -6,7 +6,18 @@
 
 ```
 src
-  component
+  graphql
+    queries
+      me.graphql
+    mutations
+      login.graphql
+    index.tsx
+  translations
+    en-US
+      common.json
+    vi-VN
+      common.json
+  components
     button
       index.tsx
       styles.ts
