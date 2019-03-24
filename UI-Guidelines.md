@@ -1,6 +1,6 @@
 Colors
 
-![image](https://user-images.githubusercontent.com/11881459/54873892-dc112600-4e12-11e9-8c66-fda43687fdf0.png)
+![image](https://user-images.githubusercontent.com/11881459/54873916-56da4100-4e13-11e9-8121-bfbc6db35acd.png)
 
 Typography
 
