@@ -75,3 +75,7 @@ If there are any problem, try restarting the Docker Desktop for Windows first th
   I had already mentioned about this above.
 
   [https://github.com/docker/for-win/issues/2946#issuecomment-467295071](https://github.com/docker/for-win/issues/2946#issuecomment-467295071)
+
+### Unauthorized: incorrect username or password
+
+  docker login --username xxx --password yyy
