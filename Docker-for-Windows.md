@@ -7,9 +7,8 @@
 
 ## Download
 
-Download from [https://hub.docker.com/editions/community/docker-ce-desktop-windows]
+Download from [https://hub.docker.com/editions/community/docker-ce-desktop-windows](https://hub.docker.com/editions/community/docker-ce-desktop-windows)
 
-(https://hub.docker.com/editions/community/docker-ce-desktop-windows)
 ![1](https://user-images.githubusercontent.com/28696888/55367951-baeabc80-5519-11e9-8adf-15e10e507410.png)
 
 
@@ -46,17 +45,21 @@ If there are any problem, try restarting the Docker Desktop for Windows first th
 
   ![6](https://user-images.githubusercontent.com/28696888/55367993-dfdf2f80-5519-11e9-93ff-f3ccfa89e1d1.png)
 
-### Open Hyper-V Administration Properties
+#### Open Hyper-V Administration Properties
 
   ![7](https://user-images.githubusercontent.com/28696888/55367995-e1105c80-5519-11e9-8cf7-fd4aea53a4cb.png)
 
   * Add the **Administrator** user and **Authenticated User**
 
-### Open **Docker Desktop for Windows** setting
+#### Open **Docker Desktop for Windows** setting
 
   ![8](https://user-images.githubusercontent.com/28696888/55367998-e2da2000-5519-11e9-949b-5e5914578357.png)
 
-  * Enable driver **C** then click Apply.
+  * Enable driver where the project directory located (for example: **C**) then click Apply.
+
+#### Also make sure that the docker-users group has the **Full Control** access to the project
+
+![image](https://user-images.githubusercontent.com/28696888/55457912-9a079180-5615-11e9-971b-1a1be8b5ac4a.png)
 
 ### After that, everything should be ready. Enjoy a very fast development compare to the Docker Toolbox solution. Happy coding.
 
