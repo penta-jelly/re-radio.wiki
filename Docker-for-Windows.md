@@ -79,3 +79,8 @@ If there are any problem, try restarting the Docker Desktop for Windows first th
 ### Unauthorized: incorrect username or password
 
   docker login --username xxx --password yyy
+
+### Docker won't start containers
+  
+  Turn off fast startup
+  [https://github.com/docker/for-win/issues/1038#issuecomment-458440399](https://github.com/docker/for-win/issues/1038#issuecomment-458440399)
