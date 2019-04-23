@@ -1,10 +1,21 @@
 # Contribution guideline
 
-## IDE
+## IDE (Integrated Development Environment)
 
 ### VSCode: 💯 
 
 Recommended, the project has already included configuration that fit the project need. On first time openning the project, developers should install all recommended extensions that included in `.vscode\extensions.json` files.
+
+**Note: Right now, the VS code is having a performance issue while developing with Client code with Windows 10 (MacOS are not tested). Hence, please consider to use other alternative IDEs.**
+
+### IntelliJ IDEA/Webstorm: 🚀 
+
+There are some configurations & plugins that need to be manually installed:
+
+* **TSLint**
+* **JS GraphQL**
+* **Prettier**: Bind a hotkey for running format script everytime you save the file. Regarding the automatically formatting, Intellij are not supported to auto format the file after changing, to do so please follow this [guideline](https://prettier.io/docs/en/webstorm.html).
+
 
 ## Branches naming convention
 
