@@ -4,7 +4,7 @@
 
 ### VSCode: 💯 
 
-Recommended, the project has already included configuration that fit the project need. On first time openning the project, developers should install all recommended extensions that included in `.vscode\extensions.json` files.
+Recommended, the project has already included a configuration that fit the project need. On the first time opening the project, developers should install all recommended extensions that included in `.vscode\extensions.json` files.
 
 **Note: Right now, the VS code is having a performance issue while developing with Client code with Windows 10 (MacOS are not tested). Hence, please consider to use other alternative IDEs.**
 
@@ -12,9 +12,9 @@ Recommended, the project has already included configuration that fit the project
 
 There are some configurations & plugins that need to be manually installed:
 
-* **TSLint**
+* **ESLint**
 * **JS GraphQL**
-* **Prettier**: Bind a hotkey for running format script everytime you save the file. Regarding the automatically formatting, Intellij are not supported to auto format the file after changing, to do so please follow this [guideline](https://prettier.io/docs/en/webstorm.html).
+* **Prettier**: Bind a hotkey for running format script every time you save the file. Regarding the automatically formatting, IntelliJ are not supported to auto format the file after changing, to do so please follow this [guideline](https://prettier.io/docs/en/webstorm.html).
 
 
 ## Branches naming convention
@@ -47,4 +47,4 @@ There are some configurations & plugins that need to be manually installed:
 
 ### Always rebase to child branches
 
-### Excecute `sh install.sh` after every rebase
+### Execute `sh install.sh` after every rebase that contains any changes in package*.json
