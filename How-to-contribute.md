@@ -29,19 +29,19 @@ There are some configurations & plugins that need to be manually installed:
 
 ### Feature
 
-- feat\<scope>: <Commit_message>
+- feat(\<scope>): <commit_message>
 
 ### Bug fix
 
-- fix\<scope>: <commit_message>
+- fix(\<scope>): <commit_message>
 
 ### Refactor
 
-- refactor\<scope>: <commit_message>
+- refactor(\<scope>): <commit_message>
 
 ### Chore
 
-- chore\<scope>: <commit_message>
+- chore(\<scope>): <commit_message>
 
 ## Development rules
 
