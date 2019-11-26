@@ -42,9 +42,3 @@ There are some configurations & plugins that need to be manually installed:
 ### Chore
 
 - chore(\<scope>): <commit_message>
-
-## Development rules
-
-### Always rebase to child branches
-
-### Execute `sh install.sh` after every rebase that contains any changes in package*.json
