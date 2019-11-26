@@ -6,8 +6,6 @@
 
 Recommended, the project has already included a configuration that fit the project need. On the first time opening the project, developers should install all recommended extensions that included in `.vscode\extensions.json` files.
 
-**Note: Right now, the VS code is having a performance issue while developing with Client code with Windows 10 (MacOS are not tested). Hence, please consider to use other alternative IDEs.**
-
 ### IntelliJ IDEA/Webstorm: 🚀 
 
 There are some configurations & plugins that need to be manually installed:
